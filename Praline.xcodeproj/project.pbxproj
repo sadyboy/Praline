@@ -1,0 +1,483 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		06C3B737D7CDEBDF8F1186F9 /* MemoryGameView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9A3DE336E20A73BF88F7AFF4 /* MemoryGameView.swift */; };
+		1BB8E4A8EF14595F39E91CE8 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = D8703406E9B80F661A813DA6 /* Assets.xcassets */; };
+		31B59CD8CE3D562956AA32ED /* OnboardingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3B78F0C6D155EAD9482F5AA3 /* OnboardingView.swift */; };
+		36987ADA530F7ACD135B6C8F /* GameStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = F92784EA6A224936E12BF6ED /* GameStore.swift */; };
+		3A66F1FEEB463DCCAFD1CBD8 /* BakeryHomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 041269B680F9FE2C54B8642A /* BakeryHomeView.swift */; };
+		52A14339F229A31638D6DCA7 /* BrainProfileView.swift in Sources */ = {isa = PBXBuildFile; fileRef = ED22F19D68BDAB535AA257C1 /* BrainProfileView.swift */; };
+		54BDD8953ECA997E6956AED0 /* GalleryAndMoodViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9BE6AE67227EB6B9C81F821F /* GalleryAndMoodViews.swift */; };
+		7A54D4B25D5631861F7FBB94 /* LogicGameView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 39A1D0D5C974FF0563D3E4B0 /* LogicGameView.swift */; };
+		7B28D26150395EC373A1D666 /* BreathSessionView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 03F503003C233CA4F603D9CD /* BreathSessionView.swift */; };
+		806F111222A877662B637FB5 /* PralineApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 78175A4874AF4A77F183DB69 /* PralineApp.swift */; };
+		824942E29D2EF04AD1F7F828 /* GameContainerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B2F8F8E1C4C8A8974825C318 /* GameContainerView.swift */; };
+		8CEABCEAFF9F888A5CC58DF5 /* Models.swift in Sources */ = {isa = PBXBuildFile; fileRef = 143D6A138ECAC569DB6A5356 /* Models.swift */; };
+		9B457A683EF2404422D1A832 /* HabitEditorView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 066F157218058ADC1B7D4DA9 /* HabitEditorView.swift */; };
+		9F3F0E638B544A82950A7184 /* HabitDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A2311A56538A5CCAD155F1D1 /* HabitDetailView.swift */; };
+		A1F0A28302E0A29582B0FC80 /* BrainMapView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F3BA52ABA2DEA8FD2569AE16 /* BrainMapView.swift */; };
+		A36F602CE8C81F61EDED4AB6 /* Haptics.swift in Sources */ = {isa = PBXBuildFile; fileRef = D0BC69BA4E63426EE11DCE86 /* Haptics.swift */; };
+		A468E61E942C7A214CD0415A /* Theme.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3CBEFC8CE26CAC9334FF3E22 /* Theme.swift */; };
+		A945672BC0CC753630852B7B /* FocusGameView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A6D33D99D6B74D93B432BCC6 /* FocusGameView.swift */; };
+		C5B384F11555A9B26D578D65 /* BreatheHomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2479A554D5B38E5E727DC70A /* BreatheHomeView.swift */; };
+		DE1431743282AA035618B8FC /* MathGameView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1FAF3D14F92564ECF5D5DB91 /* MathGameView.swift */; };
+		E3E4A88F84A8B4BB4669E805 /* RecipeBookView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F2F2CE5A715D12082D3C480C /* RecipeBookView.swift */; };
+		E5ACEC9AC3714F1E5EACAE3A /* Art.swift in Sources */ = {isa = PBXBuildFile; fileRef = 37CBB03845264C8551D0F981 /* Art.swift */; };
+		E6E1E68BDA2041192A0B3EB9 /* HabitsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4947838788C95F1398DA7659 /* HabitsView.swift */; };
+		F57FF429022A4D3A2E473E2D /* ProfileView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4656F7168ED87187D44B107F /* ProfileView.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		03F503003C233CA4F603D9CD /* BreathSessionView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BreathSessionView.swift; sourceTree = "<group>"; };
+		041269B680F9FE2C54B8642A /* BakeryHomeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BakeryHomeView.swift; sourceTree = "<group>"; };
+		066F157218058ADC1B7D4DA9 /* HabitEditorView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HabitEditorView.swift; sourceTree = "<group>"; };
+		143D6A138ECAC569DB6A5356 /* Models.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Models.swift; sourceTree = "<group>"; };
+		1FAF3D14F92564ECF5D5DB91 /* MathGameView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MathGameView.swift; sourceTree = "<group>"; };
+		2479A554D5B38E5E727DC70A /* BreatheHomeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BreatheHomeView.swift; sourceTree = "<group>"; };
+		37CBB03845264C8551D0F981 /* Art.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Art.swift; sourceTree = "<group>"; };
+		39A1D0D5C974FF0563D3E4B0 /* LogicGameView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LogicGameView.swift; sourceTree = "<group>"; };
+		3B78F0C6D155EAD9482F5AA3 /* OnboardingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OnboardingView.swift; sourceTree = "<group>"; };
+		3CBEFC8CE26CAC9334FF3E22 /* Theme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Theme.swift; sourceTree = "<group>"; };
+		4656F7168ED87187D44B107F /* ProfileView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProfileView.swift; sourceTree = "<group>"; };
+		4947838788C95F1398DA7659 /* HabitsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HabitsView.swift; sourceTree = "<group>"; };
+		78175A4874AF4A77F183DB69 /* PralineApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PralineApp.swift; sourceTree = "<group>"; };
+		9A3DE336E20A73BF88F7AFF4 /* MemoryGameView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MemoryGameView.swift; sourceTree = "<group>"; };
+		9BE6AE67227EB6B9C81F821F /* GalleryAndMoodViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GalleryAndMoodViews.swift; sourceTree = "<group>"; };
+		A2311A56538A5CCAD155F1D1 /* HabitDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HabitDetailView.swift; sourceTree = "<group>"; };
+		A6D33D99D6B74D93B432BCC6 /* FocusGameView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FocusGameView.swift; sourceTree = "<group>"; };
+		B2F8F8E1C4C8A8974825C318 /* GameContainerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GameContainerView.swift; sourceTree = "<group>"; };
+		D0BC69BA4E63426EE11DCE86 /* Haptics.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Haptics.swift; sourceTree = "<group>"; };
+		D2A57DC1D883FD21FB995169 /* Praline.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Praline.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		D8703406E9B80F661A813DA6 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		ED22F19D68BDAB535AA257C1 /* BrainProfileView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BrainProfileView.swift; sourceTree = "<group>"; };
+		F2F2CE5A715D12082D3C480C /* RecipeBookView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RecipeBookView.swift; sourceTree = "<group>"; };
+		F3BA52ABA2DEA8FD2569AE16 /* BrainMapView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BrainMapView.swift; sourceTree = "<group>"; };
+		F92784EA6A224936E12BF6ED /* GameStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GameStore.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		DAF6AA633395B1B76148E35B /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		0FA96807BDAC3848FC0D670B /* Games */ = {
+			isa = PBXGroup;
+			children = (
+				A6D33D99D6B74D93B432BCC6 /* FocusGameView.swift */,
+				39A1D0D5C974FF0563D3E4B0 /* LogicGameView.swift */,
+				1FAF3D14F92564ECF5D5DB91 /* MathGameView.swift */,
+				9A3DE336E20A73BF88F7AFF4 /* MemoryGameView.swift */,
+			);
+			path = Games;
+			sourceTree = "<group>";
+		};
+		12ACEFC452D8F189B3060AEB /* Breathe */ = {
+			isa = PBXGroup;
+			children = (
+				03F503003C233CA4F603D9CD /* BreathSessionView.swift */,
+				2479A554D5B38E5E727DC70A /* BreatheHomeView.swift */,
+				9BE6AE67227EB6B9C81F821F /* GalleryAndMoodViews.swift */,
+			);
+			path = Breathe;
+			sourceTree = "<group>";
+		};
+		22EE43E5F9A80405E6DFEACD /* App */ = {
+			isa = PBXGroup;
+			children = (
+				3B78F0C6D155EAD9482F5AA3 /* OnboardingView.swift */,
+				78175A4874AF4A77F183DB69 /* PralineApp.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		39173558B7F8BBD9119F85A1 /* Core */ = {
+			isa = PBXGroup;
+			children = (
+				F92784EA6A224936E12BF6ED /* GameStore.swift */,
+				D0BC69BA4E63426EE11DCE86 /* Haptics.swift */,
+				143D6A138ECAC569DB6A5356 /* Models.swift */,
+				3CBEFC8CE26CAC9334FF3E22 /* Theme.swift */,
+			);
+			path = Core;
+			sourceTree = "<group>";
+		};
+		4815E8BA076BC7E930F44831 /* Praline */ = {
+			isa = PBXGroup;
+			children = (
+				D8703406E9B80F661A813DA6 /* Assets.xcassets */,
+				22EE43E5F9A80405E6DFEACD /* App */,
+				73F795DB3765BB949DE035F0 /* Art */,
+				76085B33A422F393892763CD /* Bakery */,
+				CAE5B28A4E9C22BB046A70E8 /* Brain */,
+				12ACEFC452D8F189B3060AEB /* Breathe */,
+				39173558B7F8BBD9119F85A1 /* Core */,
+				C907C6DAE1F56B74806F4E20 /* Habits */,
+				7AE059D0335D821F037FDBE0 /* Profile */,
+			);
+			path = Praline;
+			sourceTree = "<group>";
+		};
+		73F795DB3765BB949DE035F0 /* Art */ = {
+			isa = PBXGroup;
+			children = (
+				37CBB03845264C8551D0F981 /* Art.swift */,
+			);
+			path = Art;
+			sourceTree = "<group>";
+		};
+		76085B33A422F393892763CD /* Bakery */ = {
+			isa = PBXGroup;
+			children = (
+				041269B680F9FE2C54B8642A /* BakeryHomeView.swift */,
+				F2F2CE5A715D12082D3C480C /* RecipeBookView.swift */,
+			);
+			path = Bakery;
+			sourceTree = "<group>";
+		};
+		7AE059D0335D821F037FDBE0 /* Profile */ = {
+			isa = PBXGroup;
+			children = (
+				4656F7168ED87187D44B107F /* ProfileView.swift */,
+			);
+			path = Profile;
+			sourceTree = "<group>";
+		};
+		86024CAD1E83101D97359D73 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				D2A57DC1D883FD21FB995169 /* Praline.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		C907C6DAE1F56B74806F4E20 /* Habits */ = {
+			isa = PBXGroup;
+			children = (
+				A2311A56538A5CCAD155F1D1 /* HabitDetailView.swift */,
+				066F157218058ADC1B7D4DA9 /* HabitEditorView.swift */,
+				4947838788C95F1398DA7659 /* HabitsView.swift */,
+			);
+			path = Habits;
+			sourceTree = "<group>";
+		};
+		CAE5B28A4E9C22BB046A70E8 /* Brain */ = {
+			isa = PBXGroup;
+			children = (
+				F3BA52ABA2DEA8FD2569AE16 /* BrainMapView.swift */,
+				ED22F19D68BDAB535AA257C1 /* BrainProfileView.swift */,
+				B2F8F8E1C4C8A8974825C318 /* GameContainerView.swift */,
+				0FA96807BDAC3848FC0D670B /* Games */,
+			);
+			path = Brain;
+			sourceTree = "<group>";
+		};
+		FAD58DE7366495DB4650CFEF = {
+			isa = PBXGroup;
+			children = (
+				4815E8BA076BC7E930F44831 /* Praline */,
+				86024CAD1E83101D97359D73 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		42AEFBAE01D2DFD981F7DA7D /* Praline */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = DD5B959833E219C36151D647 /* Build configuration list for PBXNativeTarget "Praline" */;
+			buildPhases = (
+				0F78FE532035D122ED352DBA /* Sources */,
+				DAF6AA633395B1B76148E35B /* Frameworks */,
+				943E4BBD9B51C81965501BA3 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = Praline;
+			productName = Praline;
+			productReference = D2A57DC1D883FD21FB995169 /* Praline.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		46F86FAA6BBF9AC94A7E4595 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1500;
+				LastUpgradeCheck = 1500;
+				TargetAttributes = {
+					42AEFBAE01D2DFD981F7DA7D = {
+						CreatedOnToolsVersion = 15.0;
+					};
+				};
+			};
+			buildConfigurationList = 2CA666E9AB7FD185F98B8152 /* Build configuration list for PBXProject "Praline" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = FAD58DE7366495DB4650CFEF;
+			productRefGroup = 86024CAD1E83101D97359D73 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				42AEFBAE01D2DFD981F7DA7D /* Praline */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		943E4BBD9B51C81965501BA3 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				1BB8E4A8EF14595F39E91CE8 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		0F78FE532035D122ED352DBA /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				31B59CD8CE3D562956AA32ED /* OnboardingView.swift in Sources */,
+				806F111222A877662B637FB5 /* PralineApp.swift in Sources */,
+				E5ACEC9AC3714F1E5EACAE3A /* Art.swift in Sources */,
+				3A66F1FEEB463DCCAFD1CBD8 /* BakeryHomeView.swift in Sources */,
+				E3E4A88F84A8B4BB4669E805 /* RecipeBookView.swift in Sources */,
+				A1F0A28302E0A29582B0FC80 /* BrainMapView.swift in Sources */,
+				52A14339F229A31638D6DCA7 /* BrainProfileView.swift in Sources */,
+				824942E29D2EF04AD1F7F828 /* GameContainerView.swift in Sources */,
+				A945672BC0CC753630852B7B /* FocusGameView.swift in Sources */,
+				7A54D4B25D5631861F7FBB94 /* LogicGameView.swift in Sources */,
+				DE1431743282AA035618B8FC /* MathGameView.swift in Sources */,
+				06C3B737D7CDEBDF8F1186F9 /* MemoryGameView.swift in Sources */,
+				7B28D26150395EC373A1D666 /* BreathSessionView.swift in Sources */,
+				C5B384F11555A9B26D578D65 /* BreatheHomeView.swift in Sources */,
+				54BDD8953ECA997E6956AED0 /* GalleryAndMoodViews.swift in Sources */,
+				36987ADA530F7ACD135B6C8F /* GameStore.swift in Sources */,
+				A36F602CE8C81F61EDED4AB6 /* Haptics.swift in Sources */,
+				8CEABCEAFF9F888A5CC58DF5 /* Models.swift in Sources */,
+				A468E61E942C7A214CD0415A /* Theme.swift in Sources */,
+				9F3F0E638B544A82950A7184 /* HabitDetailView.swift in Sources */,
+				9B457A683EF2404422D1A832 /* HabitEditorView.swift in Sources */,
+				E6E1E68BDA2041192A0B3EB9 /* HabitsView.swift in Sources */,
+				F57FF429022A4D3A2E473E2D /* ProfileView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		2B645610CD3D8D67581A2E9D /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		638A1DC68E43C0A57EEF0228 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		6791BF1F1E8A3A0981023556 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = Nectavel;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.puzzle-games";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = UIInterfaceOrientationPortrait;
+				INFOPLIST_KEY_UIUserInterfaceStyle = Light;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.liudmylaluzan.nectavel;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		ADF8D10C1FBA999C12F23879 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = Nectavel;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.puzzle-games";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = UIInterfaceOrientationPortrait;
+				INFOPLIST_KEY_UIUserInterfaceStyle = Light;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.liudmylaluzan.nectavel;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		2CA666E9AB7FD185F98B8152 /* Build configuration list for PBXProject "Praline" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				638A1DC68E43C0A57EEF0228 /* Debug */,
+				2B645610CD3D8D67581A2E9D /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		DD5B959833E219C36151D647 /* Build configuration list for PBXNativeTarget "Praline" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				ADF8D10C1FBA999C12F23879 /* Debug */,
+				6791BF1F1E8A3A0981023556 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 46F86FAA6BBF9AC94A7E4595 /* Project object */;
+}
